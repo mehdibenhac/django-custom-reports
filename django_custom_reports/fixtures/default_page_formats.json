@@ -1,0 +1,172 @@
+[
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk":  1,
+        "fields":  {
+            "name": "A4 Portrait",
+            "slug": "a4",
+            "width": "210.00",
+            "height": "297.00",
+            "unit": "mm",
+            "orientation": "portrait",
+            "margin_top": "20.00",
+            "margin_right": "15.00",
+            "margin_bottom": "20.00",
+            "margin_left": "15.00",
+            "is_default": true
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk": 2,
+        "fields": {
+            "name": "A4 Landscape",
+            "slug": "a4-landscape",
+            "width": "297.00",
+            "height": "210.00",
+            "unit": "mm",
+            "orientation": "landscape",
+            "margin_top": "15.00",
+            "margin_right": "20.00",
+            "margin_bottom": "15.00",
+            "margin_left": "20.00",
+            "is_default": false
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk": 3,
+        "fields": {
+            "name": "US Letter Portrait",
+            "slug": "letter",
+            "width": "8.50",
+            "height":  "11.00",
+            "unit": "in",
+            "orientation": "portrait",
+            "margin_top": "0.75",
+            "margin_right":  "0.75",
+            "margin_bottom": "0.75",
+            "margin_left": "0.75",
+            "is_default": false
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk": 4,
+        "fields": {
+            "name": "US Letter Landscape",
+            "slug": "letter-landscape",
+            "width":  "11.00",
+            "height":  "8.50",
+            "unit": "in",
+            "orientation": "landscape",
+            "margin_top": "0.75",
+            "margin_right":  "0.75",
+            "margin_bottom": "0.75",
+            "margin_left":  "0.75",
+            "is_default": false
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk": 5,
+        "fields": {
+            "name":  "US Legal Portrait",
+            "slug":  "legal",
+            "width":  "8.50",
+            "height": "14.00",
+            "unit": "in",
+            "orientation": "portrait",
+            "margin_top": "1.00",
+            "margin_right": "0.75",
+            "margin_bottom": "1.00",
+            "margin_left": "0.75",
+            "is_default": false
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk":  6,
+        "fields":  {
+            "name": "A3 Portrait",
+            "slug": "a3",
+            "width": "297.00",
+            "height": "420.00",
+            "unit": "mm",
+            "orientation": "portrait",
+            "margin_top":  "25.00",
+            "margin_right": "20.00",
+            "margin_bottom": "25.00",
+            "margin_left": "20.00",
+            "is_default": false
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk": 7,
+        "fields": {
+            "name": "A5 Portrait",
+            "slug":  "a5",
+            "width": "148.00",
+            "height": "210.00",
+            "unit":  "mm",
+            "orientation":  "portrait",
+            "margin_top": "15.00",
+            "margin_right": "12.00",
+            "margin_bottom": "15.00",
+            "margin_left": "12.00",
+            "is_default": false
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk":  8,
+        "fields":  {
+            "name": "Receipt (80mm)",
+            "slug": "receipt-80",
+            "width": "80.00",
+            "height": "297.00",
+            "unit":  "mm",
+            "orientation":  "portrait",
+            "margin_top": "5.00",
+            "margin_right": "5.00",
+            "margin_bottom": "5.00",
+            "margin_left": "5.00",
+            "is_default": false
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk": 9,
+        "fields": {
+            "name": "Label (4x6 inch)",
+            "slug": "label-4x6",
+            "width": "4.00",
+            "height":  "6.00",
+            "unit": "in",
+            "orientation": "portrait",
+            "margin_top": "0.25",
+            "margin_right":  "0.25",
+            "margin_bottom": "0.25",
+            "margin_left":  "0.25",
+            "is_default": false
+        }
+    },
+    {
+        "model": "django_custom_reports.reportpageformat",
+        "pk": 10,
+        "fields": {
+            "name":  "Tabloid (11x17 inch)",
+            "slug": "tabloid",
+            "width": "11.00",
+            "height": "17.00",
+            "unit": "in",
+            "orientation": "portrait",
+            "margin_top": "1.00",
+            "margin_right": "1.00",
+            "margin_bottom": "1.00",
+            "margin_left": "1.00",
+            "is_default": false
+        }
+    }
+]

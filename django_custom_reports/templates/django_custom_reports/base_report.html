@@ -1,0 +1,49 @@
+{# templates/django_reports/base_report.html #}
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        {# Document title #}
+        <title>{% block title %}{{ metadata.title|default:report_meta.verbose_name }}{% endblock %}</title>
+
+        {# Metadata tags #}
+        {% for tag in meta_tags %}
+        <meta name="{{ tag.name }}" content="{{ tag.content }}">
+        {% endfor %}
+
+        {# Additional meta tags #}
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        {# Embedded CSS - only used for standalone HTML, not WeasyPrint PDF #}
+        {% if embedded_css %}
+        <style>
+            {{ embedded_css|safe }}
+        </style>
+        {% endif %}
+
+        {% block extra_head %}{% endblock %}
+    </head>
+    <body>
+        {# Running header - appears on all pages except first #}
+        {% block running_header %}
+        <div class="running-header">
+            {% block header_content %}{% endblock %}
+        </div>
+        {% endblock %}
+
+        {# Main report content #}
+        <main class="report-content">
+            {% block content %}{% endblock %}
+        </main>
+
+        {# Running footer - appears on all pages #}
+        {% block running_footer %}
+        <div class="running-footer">
+            {% block footer_content %}{% endblock %}
+        </div>
+        {% endblock %}
+    </body>
+</html>

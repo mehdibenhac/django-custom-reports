@@ -1,0 +1,71 @@
+/* Color picker enhancement for color fields */
+input[type="text"][name*="color"] {
+    width: 120px;
+    padding-left: 30px;
+    font-family: monospace;
+}
+
+/* Color preview before input */
+.field-primary_color .flex-container,
+.field-secondary_color .flex-container,
+.field-text_color .flex-container,
+.field-background_color .flex-container,
+.field-border_color .flex-container {
+    position: relative;
+}
+
+/* Custom CSS field styling */
+textarea#id_custom_css {
+    font-family: 'Monaco', 'Menlo', 'Consolas', monospace;
+    font-size:  12px;
+    line-height:  1.4;
+    tab-size: 4;
+    min-height: 200px;
+    background-color: #f8f9fa;
+    border:  1px solid #ccc;
+    border-radius: 4px;
+    padding: 12px;
+}
+
+/* Fieldset descriptions */
+fieldset . description {
+    color: #666;
+    font-size: 0.85em;
+    margin-bottom: 12px;
+    padding: 8px 12px;
+    background:  #f0f4f8;
+    border-left: 3px solid #007bff;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Report list styling */
+.column-display_color_palette span {
+    cursor: help;
+}
+
+/* Inactive report styling */
+tr.row-is_active-False {
+    opacity: 0.6;
+}
+
+tr.row-is_active-False td {
+    background-color: #f9f9f9;
+}
+
+/* Dimension fields inline */
+.field-width,
+.field-height,
+. field-unit {
+    display:  inline-block;
+    margin-right: 10px;
+}
+
+/* Margin fields grid */
+.fieldset-margins .form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.fieldset-margins .form-row .field-box {
+    flex: 1;
+}

@@ -1,0 +1,230 @@
+[
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk":  1,
+        "fields":  {
+            "name": "Default",
+            "slug": "default",
+            "primary_color": "#2563eb",
+            "secondary_color": "#64748b",
+            "background_color": "#ffffff",
+            "text_color": "#1e293b",
+            "border_color": "#e2e8f0",
+            "font_family": "\"Inter\", \"Helvetica Neue\", Arial, sans-serif",
+            "heading_font_family": "\"Inter\", \"Helvetica Neue\", Arial, sans-serif",
+            "font_size_base": "11pt",
+            "line_height":  "1.50",
+            "custom_css": "",
+            "is_default": true
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 2,
+        "fields": {
+            "name": "Professional",
+            "slug": "professional",
+            "primary_color":  "#1e3a5f",
+            "secondary_color":  "#6b7280",
+            "background_color": "#ffffff",
+            "text_color":  "#111827",
+            "border_color": "#d1d5db",
+            "font_family": "\"Georgia\", \"Times New Roman\", serif",
+            "heading_font_family": "\"Helvetica Neue\", Arial, sans-serif",
+            "font_size_base": "11pt",
+            "line_height": "1.60",
+            "custom_css":  "/* Professional theme enhancements */\nh1, h2, h3 {\n    letter-spacing: -0.025em;\n}\n\ntable th {\n    text-transform: uppercase;\n    font-size: 0.85em;\n    letter-spacing: 0.05em;\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 3,
+        "fields": {
+            "name": "Modern",
+            "slug": "modern",
+            "primary_color":  "#6366f1",
+            "secondary_color": "#a1a1aa",
+            "background_color": "#ffffff",
+            "text_color": "#18181b",
+            "border_color": "#e4e4e7",
+            "font_family": "\"Inter\", system-ui, -apple-system, sans-serif",
+            "heading_font_family": "\"Inter\", system-ui, -apple-system, sans-serif",
+            "font_size_base": "10pt",
+            "line_height": "1.55",
+            "custom_css":  "/* Modern theme enhancements */\n: root {\n    --border-radius: 8px;\n}\n\ntable {\n    border-radius: var(--border-radius);\n    overflow: hidden;\n}\n\ntable th: first-child {\n    border-top-left-radius: var(--border-radius);\n}\n\ntable th:last-child {\n    border-top-right-radius: var(--border-radius);\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 4,
+        "fields": {
+            "name": "Corporate",
+            "slug": "corporate",
+            "primary_color":  "#0f172a",
+            "secondary_color": "#475569",
+            "background_color": "#ffffff",
+            "text_color":  "#0f172a",
+            "border_color": "#cbd5e1",
+            "font_family": "\"Arial\", \"Helvetica Neue\", sans-serif",
+            "heading_font_family": "\"Arial Black\", \"Arial\", sans-serif",
+            "font_size_base": "10pt",
+            "line_height": "1.45",
+            "custom_css":  "/* Corporate theme enhancements */\nh1 {\n    border-bottom: 3px solid var(--color-primary);\n    padding-bottom: 0.5rem;\n}\n\ntable th {\n    border-bottom: 2px solid var(--color-primary);\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 5,
+        "fields": {
+            "name": "Minimal",
+            "slug": "minimal",
+            "primary_color":  "#171717",
+            "secondary_color": "#737373",
+            "background_color": "#ffffff",
+            "text_color": "#262626",
+            "border_color": "#f5f5f5",
+            "font_family": "\"Helvetica Neue\", Arial, sans-serif",
+            "heading_font_family": "\"Helvetica Neue\", Arial, sans-serif",
+            "font_size_base": "10pt",
+            "line_height": "1.50",
+            "custom_css":  "/* Minimal theme - clean and simple */\ntable th {\n    background-color: transparent;\n    color: var(--color-text);\n    border-bottom: 2px solid var(--color-text);\n}\n\ntable td {\n    border-bottom-color: var(--color-border);\n}\n\n.report-header {\n    border-bottom: 1px solid var(--color-border);\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 6,
+        "fields": {
+            "name": "Elegant",
+            "slug": "elegant",
+            "primary_color":  "#7c3aed",
+            "secondary_color": "#8b5cf6",
+            "background_color": "#ffffff",
+            "text_color":  "#1f2937",
+            "border_color": "#e5e7eb",
+            "font_family": "\"Crimson Text\", \"Georgia\", serif",
+            "heading_font_family": "\"Playfair Display\", \"Georgia\", serif",
+            "font_size_base": "11pt",
+            "line_height": "1.65",
+            "custom_css":  "/* Elegant theme - sophisticated styling */\nh1, h2, h3 {\n    font-weight: 600;\n}\n\nh1 {\n    font-style: italic;\n}\n\ntable th {\n    font-family: var(--font-family);\n    font-weight: 600;\n    text-transform: none;\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 7,
+        "fields": {
+            "name": "Bold",
+            "slug": "bold",
+            "primary_color":  "#dc2626",
+            "secondary_color": "#57534e",
+            "background_color": "#ffffff",
+            "text_color":  "#1c1917",
+            "border_color":  "#d6d3d1",
+            "font_family":  "\"Roboto\", \"Arial\", sans-serif",
+            "heading_font_family": "\"Roboto Condensed\", \"Arial Narrow\", sans-serif",
+            "font_size_base":  "10pt",
+            "line_height": "1.50",
+            "custom_css":  "/* Bold theme - strong visual impact */\nh1 {\n    font-weight: 700;\n    text-transform: uppercase;\n    letter-spacing: 0.1em;\n}\n\ntable th {\n    font-weight: 700;\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 8,
+        "fields": {
+            "name": "Nature",
+            "slug": "nature",
+            "primary_color":  "#166534",
+            "secondary_color": "#65a30d",
+            "background_color": "#ffffff",
+            "text_color":  "#1a2e05",
+            "border_color": "#d9f99d",
+            "font_family":  "\"Source Sans Pro\", \"Trebuchet MS\", sans-serif",
+            "heading_font_family": "\"Source Sans Pro\", \"Trebuchet MS\", sans-serif",
+            "font_size_base": "11pt",
+            "line_height": "1.55",
+            "custom_css": "/* Nature theme - organic feel */\n.report-header {\n    border-bottom-color: var(--color-secondary);\n}\n\ntable th {\n    background:  linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 9,
+        "fields": {
+            "name": "Ocean",
+            "slug": "ocean",
+            "primary_color":  "#0369a1",
+            "secondary_color": "#0ea5e9",
+            "background_color": "#ffffff",
+            "text_color": "#0c4a6e",
+            "border_color": "#bae6fd",
+            "font_family":  "\"Open Sans\", \"Segoe UI\", sans-serif",
+            "heading_font_family": "\"Open Sans\", \"Segoe UI\", sans-serif",
+            "font_size_base": "10pt",
+            "line_height": "1.50",
+            "custom_css": "/* Ocean theme - calm and professional */\n.report-header {\n    background:  linear-gradient(180deg, rgba(14, 165, 233, 0.05) 0%, transparent 100%);\n    padding: 1.5rem;\n    margin: -1rem -1rem 1.5rem -1rem;\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model": "django_custom_reports.reporttheme",
+        "pk": 10,
+        "fields": {
+            "name": "Monochrome",
+            "slug":  "monochrome",
+            "primary_color": "#000000",
+            "secondary_color": "#525252",
+            "background_color": "#ffffff",
+            "text_color": "#000000",
+            "border_color": "#d4d4d4",
+            "font_family": "\"Courier New\", \"Courier\", monospace",
+            "heading_font_family": "\"Arial\", \"Helvetica\", sans-serif",
+            "font_size_base": "10pt",
+            "line_height": "1.45",
+            "custom_css":  "/* Monochrome theme - classic black & white */\ntable th {\n    background-color: #000000;\n    color: #ffffff;\n}\n\ntable tr:nth-child(even) {\n    background-color: #f5f5f5;\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model":  "django_custom_reports.reporttheme",
+        "pk": 11,
+        "fields": {
+            "name": "High Contrast",
+            "slug":  "high-contrast",
+            "primary_color": "#000000",
+            "secondary_color": "#333333",
+            "background_color": "#ffffff",
+            "text_color": "#000000",
+            "border_color": "#000000",
+            "font_family": "\"Arial\", sans-serif",
+            "heading_font_family": "\"Arial\", sans-serif",
+            "font_size_base": "12pt",
+            "line_height": "1.60",
+            "custom_css":  "/* High Contrast theme - accessibility focused */\n* {\n    font-weight: 500;\n}\n\nh1, h2, h3, h4, th {\n    font-weight:  700;\n}\n\ntable, th, td {\n    border:  2px solid #000000;\n}\n\na {\n    text-decoration: underline;\n    text-decoration-thickness: 2px;\n}",
+            "is_default":  false
+        }
+    },
+    {
+        "model":  "django_custom_reports.reporttheme",
+        "pk": 12,
+        "fields": {
+            "name": "Receipt",
+            "slug": "receipt",
+            "primary_color":  "#000000",
+            "secondary_color": "#4b5563",
+            "background_color": "#ffffff",
+            "text_color": "#000000",
+            "border_color": "#9ca3af",
+            "font_family": "\"Courier New\", monospace",
+            "heading_font_family": "\"Courier New\", monospace",
+            "font_size_base": "9pt",
+            "line_height": "1.30",
+            "custom_css":  "/* Receipt theme - thermal printer style */\nbody {\n    max-width: 80mm;\n    margin: 0 auto;\n}\n\ntable th, table td {\n    padding: 2px 4px;\n    font-size: 9pt;\n}\n\ntable th {\n    background-color: transparent;\n    color: #000000;\n    border-bottom: 1px dashed #000000;\n}\n\ntable td {\n    border-bottom:  none;\n}\n\n.report-header, .report-footer {\n    text-align: center;\n    border:  none;\n}\n\nhr {\n    border:  none;\n    border-top: 1px dashed #000000;\n}",
+            "is_default":  false
+        }
+    }
+]

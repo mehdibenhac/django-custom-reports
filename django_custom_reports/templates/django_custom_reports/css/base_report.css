@@ -1,0 +1,228 @@
+{# templates/django_reports/css/base_report.css #}
+/* Django Reports - Base Stylesheet */
+/* This file is rendered as a Django template */
+
+/* ============================================
+   CSS Reset for Print
+   ============================================ */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* ============================================
+   Page Setup
+   ============================================ */
+@page {
+    size: {{ page.width }}{{ page.unit }} {{ page.height }}{{ page.unit }};
+    margin: {{ page.margin_top }}{{ page.unit }}
+            {{ page.margin_right }}{{ page.unit }}
+            {{ page.margin_bottom }}{{ page.unit }}
+            {{ page.margin_left }}{{ page.unit }};
+
+    @top-center {
+        content: element(page-header);
+    }
+
+    @bottom-center {
+        content: element(page-footer);
+    }
+
+    @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-size: 9pt;
+        color: {{ colors.secondary }};
+    }
+}
+
+@page :first {
+    @top-center {
+        content: none;
+    }
+}
+
+/* ============================================
+   CSS Custom Properties (Theme Variables)
+   ============================================ */
+:root {
+    --color-primary: {{ colors.primary }};
+    --color-secondary:  {{ colors.secondary }};
+    --color-background: {{ colors.background }};
+    --color-text: {{ colors.text }};
+    --color-border: {{ colors.border }};
+
+    --font-family:  {{ typography.font_family }};
+    --font-family-heading: {{ typography.heading_font_family }};
+    --font-size-base: {{ typography.font_size_base }};
+    --line-height: {{ typography.line_height }};
+
+    /* Computed sizes */
+    --font-size-sm: calc({{ typography.font_size_base }} * 0.875);
+    --font-size-lg: calc({{ typography.font_size_base }} * 1.25);
+    --font-size-xl: calc({{ typography.font_size_base }} * 1.5);
+    --font-size-2xl: calc({{ typography.font_size_base }} * 2);
+
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+}
+
+/* ============================================
+   Base Typography
+   ============================================ */
+html, body {
+    margin: 0;
+    padding:  0;
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height);
+    color: var(--color-text);
+    background-color: var(--color-background);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-family-heading);
+    color: var(--color-primary);
+    margin-top: 0;
+    margin-bottom: var(--spacing-md);
+    line-height: 1.2;
+}
+
+h1 { font-size: var(--font-size-2xl); }
+h2 { font-size:  var(--font-size-xl); }
+h3 { font-size: var(--font-size-lg); }
+h4 { font-size: var(--font-size-base); font-weight: 600; }
+
+p {
+    margin-top: 0;
+    margin-bottom: var(--spacing-md);
+}
+
+/* ============================================
+   Tables
+   ============================================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: var(--spacing-lg);
+}
+
+th, td {
+    padding: var(--spacing-sm) var(--spacing-md);
+    text-align: left;
+    border-bottom: 1px solid var(--color-border);
+}
+
+th {
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: color-mix(in srgb, var(--color-border) 30%, transparent);
+}
+
+tfoot td {
+    font-weight: 600;
+    border-top: 2px solid var(--color-border);
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+.text-primary { color: var(--color-primary); }
+.text-secondary { color: var(--color-secondary); }
+.text-muted { color: var(--color-secondary); }
+
+.font-bold { font-weight: 700; }
+.font-semibold { font-weight: 600; }
+.font-normal { font-weight: 400; }
+
+.text-sm { font-size: var(--font-size-sm); }
+.text-lg { font-size: var(--font-size-lg); }
+.text-xl { font-size: var(--font-size-xl); }
+
+/* Spacing */
+.mt-0 { margin-top:  0; }
+.mt-1 { margin-top: var(--spacing-xs); }
+.mt-2 { margin-top: var(--spacing-sm); }
+.mt-3 { margin-top: var(--spacing-md); }
+.mt-4 { margin-top:  var(--spacing-lg); }
+
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: var(--spacing-xs); }
+.mb-2 { margin-bottom: var(--spacing-sm); }
+.mb-3 { margin-bottom: var(--spacing-md); }
+.mb-4 { margin-bottom: var(--spacing-lg); }
+
+/* Print control */
+.page-break { page-break-after: always; }
+.page-break-before { page-break-before: always; }
+.avoid-break { page-break-inside: avoid; }
+.keep-together { page-break-inside: avoid; }
+
+/* Running elements for headers/footers */
+.running-header {
+    position: running(page-header);
+}
+
+.running-footer {
+    position: running(page-footer);
+}
+
+/* ============================================
+   Layout Components
+   ============================================ */
+.report-header {
+    margin-bottom: var(--spacing-xl);
+    padding-bottom: var(--spacing-lg);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.report-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.report-footer {
+    margin-top: var(--spacing-xl);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+    font-size: var(--font-size-sm);
+    color: var(--color-secondary);
+}
+
+/* Grid layout */
+.grid {
+    display: grid;
+    gap: var(--spacing-md);
+}
+
+.grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Flexbox utilities */
+.flex {
+    display: flex;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.flex-end {
+    display: flex;
+    justify-content: flex-end;
+}
